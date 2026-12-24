@@ -7,7 +7,7 @@
   <Shell>bash</Shell>
   <Privileged>false</Privileged>
   <Support>https://github.com/ferret-project/ferret/issues</Support>
-  <Project>https://github.com/ferret-project/ferret</Project>
+  <Project>https://digitalempire.us</Project>
   <Discord>https://discord.gg/XSkKyP2pdg</Discord>
   <ReadMe>https://github.com/ferret-project/ferret#readme</ReadMe>
   <Overview>Ferret is a self-hosted home inventory for the whole family: find anything you own. Add things by photo, barcode or a walk through a room, find them again by searching for what they are, print QR labels for boxes, and keep warranties, manuals, maintenance and an insurance report in one place. Several households and people with roles, a REST API and an MCP server for Claude and other AI assistants.&#xD;
